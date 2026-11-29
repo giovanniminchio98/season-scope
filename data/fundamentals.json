@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T12:01:41.416Z",
+ "updatedAt": "2026-11-29T12:13:59.543Z",
  "source": "yahoo",
  "bySymbol": {
   "aapl.us": {
@@ -137,8 +137,8 @@
    "gapPct": 4.8,
    "ratingLabel": "buy",
    "rec": {
-    "buy": 22,
-    "hold": 22,
+    "buy": 21,
+    "hold": 23,
     "sell": 1
    }
   },
@@ -199,7 +199,7 @@
    }
   },
   "wmt.us": {
-   "mktCap": 1059459104768,
+   "mktCap": 1056219660288,
    "name": "Walmart Inc.",
    "price": 133.13,
    "fair": 136.8,
@@ -594,7 +594,7 @@
    "fair": 473.69,
    "fairLabel": "analyst target",
    "gapPct": 34.8,
-   "ratingLabel": "strong buy",
+   "ratingLabel": "buy",
    "rec": {
     "buy": 23,
     "hold": 4,
@@ -657,6 +657,11 @@
     "sell": 2
    }
   },
+  "qh.us": {
+   "mktCap": 290494251008,
+   "name": "Quhuo Limited",
+   "price": 3.3
+  },
   "acgby.us": {
    "mktCap": 289505968128,
    "name": "Agricultural Bank of China Limited",
@@ -673,7 +678,7 @@
    "price": 1.16
   },
   "hbcyf.us": {
-   "mktCap": 285446176768,
+   "mktCap": 285433626624,
    "name": "HSBC Holdings plc",
    "price": 16.71
   },
@@ -692,7 +697,7 @@
    }
   },
   "hsbc.us": {
-   "mktCap": 284831252480,
+   "mktCap": 284818735104,
    "name": "HSBC Holdings plc",
    "price": 83.37,
    "fair": 103.02,
@@ -729,7 +734,7 @@
    "price": 0.77
   },
   "shel.us": {
-   "mktCap": 268966559744,
+   "mktCap": 268877955072,
    "name": "Shell plc",
    "price": 95.47,
    "fair": 110.81,
@@ -776,7 +781,7 @@
    }
   },
   "rydaf.us": {
-   "mktCap": 265444950016,
+   "mktCap": 265357508608,
    "name": "Shell plc",
    "price": 47.11
   },
@@ -967,8 +972,8 @@
    "gapPct": 4.4,
    "ratingLabel": "buy",
    "rec": {
-    "buy": 24,
-    "hold": 4,
+    "buy": 23,
+    "hold": 5,
     "sell": 1
    }
   },
@@ -1287,20 +1292,6 @@
     "buy": 8,
     "hold": 3,
     "sell": 2
-   }
-  },
-  "alizy.us": {
-   "mktCap": 189876879360,
-   "name": "Allianz SE",
-   "price": 50.77,
-   "fair": 63.58,
-   "fairLabel": "analyst target",
-   "gapPct": 25.2,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 1,
-    "hold": 0,
-    "sell": 1
    }
   }
  }
