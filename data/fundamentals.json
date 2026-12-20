@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T09:28:19.441Z",
+ "updatedAt": "2026-12-20T09:36:11.578Z",
  "source": "yahoo",
  "bySymbol": {
   "aapl.us": {
@@ -226,12 +226,12 @@
    }
   },
   "mu.us": {
-   "mktCap": 915176947712,
+   "mktCap": 911726346240,
    "name": "Micron Technology, Inc.",
    "price": 806.37,
-   "fair": 1312.91,
+   "fair": 1298.69,
    "fairLabel": "analyst target",
-   "gapPct": 62.8,
+   "gapPct": 61.1,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 42,
@@ -271,9 +271,9 @@
    "mktCap": 798311514112,
    "name": "Visa Inc.",
    "price": 428.21,
-   "fair": 459.31,
+   "fair": 460.55,
    "fairLabel": "analyst target",
-   "gapPct": 7.3,
+   "gapPct": 7.6,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 37,
@@ -313,9 +313,9 @@
    "mktCap": 570446118912,
    "name": "Mastercard Incorporated",
    "price": 654.8,
-   "fair": 733.83,
+   "fair": 734.78,
    "fairLabel": "analyst target",
-   "gapPct": 12.1,
+   "gapPct": 12.2,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 38,
@@ -763,9 +763,9 @@
    "mktCap": 262919618560,
    "name": "Morgan Stanley",
    "price": 168.21,
-   "fair": 209.82,
+   "fair": 208.91,
    "fairLabel": "analyst target",
-   "gapPct": 24.7,
+   "gapPct": 24.2,
    "ratingLabel": "buy",
    "rec": {
     "buy": 11,
@@ -774,7 +774,7 @@
    }
   },
   "shel.us": {
-   "mktCap": 262343671808,
+   "mktCap": 262238289920,
    "name": "Shell plc",
    "price": 93.62,
    "fair": 111.18,
@@ -805,9 +805,9 @@
    "mktCap": 261336596480,
    "name": "Caterpillar Inc.",
    "price": 571.11,
-   "fair": 778.18,
+   "fair": 774.76,
    "fairLabel": "analyst target",
-   "gapPct": 36.3,
+   "gapPct": 35.7,
    "ratingLabel": "buy",
    "rec": {
     "buy": 18,
@@ -848,7 +848,7 @@
    }
   },
   "rydaf.us": {
-   "mktCap": 257860108288,
+   "mktCap": 257756528640,
    "name": "Shell plc",
    "price": 46.01
   },
@@ -973,9 +973,9 @@
    "mktCap": 237358596096,
    "name": "The Goldman Sachs Group, Inc.",
    "price": 822.92,
-   "fair": 1013.86,
+   "fair": 1010.52,
    "fairLabel": "analyst target",
-   "gapPct": 23.2,
+   "gapPct": 22.8,
    "ratingLabel": "buy",
    "rec": {
     "buy": 10,
@@ -1030,15 +1030,15 @@
    "gapPct": 12.9,
    "ratingLabel": "buy",
    "rec": {
-    "buy": 23,
-    "hold": 5,
+    "buy": 24,
+    "hold": 4,
     "sell": 1
    }
   },
   "cgxyy.us": {
-   "mktCap": 222843109376,
+   "mktCap": 222296391680,
    "name": "China Galaxy Securities Co., Ltd.",
-   "price": 20.38
+   "price": 20.33
   },
   "dell.us": {
    "mktCap": 220886269952,
@@ -1103,10 +1103,10 @@
    "fair": 23.77,
    "fairLabel": "analyst target",
    "gapPct": 27,
-   "ratingLabel": "buy",
+   "ratingLabel": "strong buy",
    "rec": {
-    "buy": 1,
-    "hold": 1,
+    "buy": 2,
+    "hold": 0,
     "sell": 0
    }
   },
@@ -1185,13 +1185,13 @@
    "mktCap": 202654220288,
    "name": "American Express Company",
    "price": 302.22,
-   "fair": 364.33,
+   "fair": 364.83,
    "fairLabel": "analyst target",
-   "gapPct": 20.6,
+   "gapPct": 20.7,
    "ratingLabel": "buy",
    "rec": {
-    "buy": 15,
-    "hold": 14,
+    "buy": 16,
+    "hold": 13,
     "sell": 0
    }
   },
@@ -1252,8 +1252,8 @@
    "ratingLabel": "buy",
    "rec": {
     "buy": 22,
-    "hold": 6,
-    "sell": 1
+    "hold": 7,
+    "sell": 0
    }
   },
   "aph.us": {
