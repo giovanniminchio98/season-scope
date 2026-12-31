@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-30T10:59:00.928Z",
+ "updatedAt": "2026-12-31T11:18:51.255Z",
  "source": "yahoo",
  "bySymbol": {
   "aapl.us": {
-   "mktCap": 4990351441920,
+   "mktCap": 4940651560960,
    "name": "Apple Inc.",
-   "price": 343.4,
+   "price": 339.98,
    "fair": 350.33,
    "fairLabel": "analyst target",
-   "gapPct": 2,
+   "gapPct": 3,
    "ratingLabel": "buy",
    "rec": {
     "buy": 26,
@@ -17,12 +17,12 @@
    }
   },
   "googl.us": {
-   "mktCap": 3510551445504,
+   "mktCap": 3467522342912,
    "name": "Alphabet Inc.",
-   "price": 285.55,
+   "price": 282.05,
    "fair": 393.44,
    "fairLabel": "analyst target",
-   "gapPct": 37.8,
+   "gapPct": 39.5,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 54,
@@ -30,27 +30,13 @@
     "sell": 0
    }
   },
-  "goog.us": {
-   "mktCap": 3463834501120,
-   "name": "Alphabet Inc.",
-   "price": 281.75,
-   "fair": 389.87,
-   "fairLabel": "analyst target",
-   "gapPct": 38.4,
-   "ratingLabel": "strong buy",
-   "rec": {
-    "buy": 54,
-    "hold": 8,
-    "sell": 0
-   }
-  },
   "msft.us": {
-   "mktCap": 3429713575936,
+   "mktCap": 3432164360192,
    "name": "Microsoft Corporation",
-   "price": 461.84,
+   "price": 462.17,
    "fair": 635.32,
    "fairLabel": "analyst target",
-   "gapPct": 37.6,
+   "gapPct": 37.5,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 55,
@@ -58,13 +44,27 @@
     "sell": 0
    }
   },
-  "nvda.us": {
-   "mktCap": 3362640101376,
-   "name": "NVIDIA Corporation",
-   "price": 140.11,
-   "fair": 233.39,
+  "goog.us": {
+   "mktCap": 3422526636032,
+   "name": "Alphabet Inc.",
+   "price": 278.39,
+   "fair": 389.87,
    "fairLabel": "analyst target",
-   "gapPct": 66.6,
+   "gapPct": 40,
+   "ratingLabel": "strong buy",
+   "rec": {
+    "buy": 54,
+    "hold": 8,
+    "sell": 0
+   }
+  },
+  "nvda.us": {
+   "mktCap": 3280079945728,
+   "name": "NVIDIA Corporation",
+   "price": 136.67,
+   "fair": 231.9,
+   "fairLabel": "analyst target",
+   "gapPct": 69.7,
    "ratingLabel": "buy",
    "rec": {
     "buy": 51,
@@ -73,12 +73,12 @@
    }
   },
   "amzn.us": {
-   "mktCap": 2962691457024,
+   "mktCap": 2939443478528,
    "name": "Amazon.com, Inc.",
-   "price": 273.99,
+   "price": 271.84,
    "fair": 327.2,
    "fairLabel": "analyst target",
-   "gapPct": 19.4,
+   "gapPct": 20.4,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 60,
@@ -87,12 +87,12 @@
    }
   },
   "spcx.us": {
-   "mktCap": 2098274369536,
+   "mktCap": 2050740715520,
    "name": "Space Exploration Technologies Corp.",
-   "price": 154.5,
+   "price": 151,
    "fair": 251.71,
    "fairLabel": "analyst target",
-   "gapPct": 62.9,
+   "gapPct": 66.7,
    "ratingLabel": "buy",
    "rec": {
     "buy": 34,
@@ -101,12 +101,12 @@
    }
   },
   "ant.us": {
-   "mktCap": 2009540984832,
-   "name": "Anthropic, PBC Class A Common Stock",
-   "price": 150.34,
-   "fair": 149.08,
+   "mktCap": 2050041970688,
+   "name": "Anthropic, PBC",
+   "price": 153.37,
+   "fair": 149.52,
    "fairLabel": "analyst target",
-   "gapPct": -0.8,
+   "gapPct": -2.5,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 42,
@@ -115,12 +115,12 @@
    }
   },
   "avgo.us": {
-   "mktCap": 1903926968320,
+   "mktCap": 1883403714560,
    "name": "Broadcom Inc.",
-   "price": 397.98,
+   "price": 393.69,
    "fair": 502.07,
    "fairLabel": "analyst target",
-   "gapPct": 26.2,
+   "gapPct": 27.5,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 48,
@@ -129,12 +129,12 @@
    }
   },
   "meta.us": {
-   "mktCap": 1845785001984,
+   "mktCap": 1802635706368,
    "name": "Meta Platforms, Inc.",
-   "price": 722.07,
+   "price": 705.19,
    "fair": 840.88,
    "fairLabel": "analyst target",
-   "gapPct": 16.5,
+   "gapPct": 19.2,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 57,
@@ -143,13 +143,12 @@
    }
   },
   "tsm.us": {
-   "mktCap": 1776833789952,
+   "mktCap": 1770558193664,
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
-   "price": 342.59,
+   "price": 341.38,
    "fair": 592.09,
    "fairLabel": "analyst target",
-   "gapPct": 72.8,
-   "ratingLabel": "strong buy",
+   "gapPct": 73.4,
    "rec": {
     "buy": 20,
     "hold": 1,
@@ -157,12 +156,12 @@
    }
   },
   "tsla.us": {
-   "mktCap": 1518807678976,
+   "mktCap": 1531851833344,
    "name": "Tesla, Inc.",
-   "price": 384.24,
+   "price": 387.54,
    "fair": 407.37,
    "fairLabel": "analyst target",
-   "gapPct": 6,
+   "gapPct": 5.1,
    "ratingLabel": "buy",
    "rec": {
     "buy": 21,
@@ -171,12 +170,12 @@
    }
   },
   "brk-b.us": {
-   "mktCap": 1255335919616,
+   "mktCap": 1256355659776,
    "name": "Berkshire Hathaway Inc.",
-   "price": 590.88,
+   "price": 591.36,
    "fair": 564.67,
    "fairLabel": "analyst target",
-   "gapPct": -4.4,
+   "gapPct": -4.5,
    "rec": {
     "buy": 1,
     "hold": 2,
@@ -184,12 +183,12 @@
    }
   },
   "brk-a.us": {
-   "mktCap": 1253572476928,
+   "mktCap": 1255250853888,
    "name": "Berkshire Hathaway Inc.",
-   "price": 885075,
+   "price": 886260,
    "fair": 826601.25,
    "fairLabel": "analyst target",
-   "gapPct": -6.6,
+   "gapPct": -6.7,
    "rec": {
     "buy": 1,
     "hold": 1,
@@ -197,12 +196,12 @@
    }
   },
   "lly.us": {
-   "mktCap": 1202853249024,
+   "mktCap": 1192930312192,
    "name": "Eli Lilly and Company",
-   "price": 1350.39,
+   "price": 1339.25,
    "fair": 1531.43,
    "fairLabel": "analyst target",
-   "gapPct": 13.4,
+   "gapPct": 14.3,
    "ratingLabel": "buy",
    "rec": {
     "buy": 26,
@@ -211,12 +210,12 @@
    }
   },
   "wmt.us": {
-   "mktCap": 986720567296,
+   "mktCap": 976347398144,
    "name": "Walmart Inc.",
-   "price": 124.61,
+   "price": 123.3,
    "fair": 136.52,
    "fairLabel": "analyst target",
-   "gapPct": 9.6,
+   "gapPct": 10.7,
    "ratingLabel": "buy",
    "rec": {
     "buy": 39,
@@ -225,12 +224,12 @@
    }
   },
   "v.us": {
-   "mktCap": 833136689152,
+   "mktCap": 826089537536,
    "name": "Visa Inc.",
-   "price": 446.89,
+   "price": 443.11,
    "fair": 462.66,
    "fairLabel": "analyst target",
-   "gapPct": 3.5,
+   "gapPct": 4.4,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 37,
@@ -239,12 +238,13 @@
    }
   },
   "skhy.us": {
-   "mktCap": 827309293568,
+   "mktCap": 818565152768,
    "name": "SK hynix Inc.",
-   "price": 117.32,
-   "fair": 238.14,
+   "price": 116.08,
+   "fair": 235.07,
    "fairLabel": "analyst target",
-   "gapPct": 103,
+   "gapPct": 102.5,
+   "ratingLabel": "strong buy",
    "rec": {
     "buy": 14,
     "hold": 1,
@@ -252,12 +252,12 @@
    }
   },
   "jpm.us": {
-   "mktCap": 826399129600,
+   "mktCap": 818512003072,
    "name": "JPMorgan Chase & Co.",
-   "price": 311.19,
+   "price": 308.22,
    "fair": 369.96,
    "fairLabel": "analyst target",
-   "gapPct": 18.9,
+   "gapPct": 20,
    "ratingLabel": "buy",
    "rec": {
     "buy": 16,
@@ -266,12 +266,12 @@
    }
   },
   "mu.us": {
-   "mktCap": 805422104576,
+   "mktCap": 789446000640,
    "name": "Micron Technology, Inc.",
-   "price": 712.35,
+   "price": 698.22,
    "fair": 1287.37,
    "fairLabel": "analyst target",
-   "gapPct": 80.7,
+   "gapPct": 84.4,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 43,
@@ -280,12 +280,12 @@
    }
   },
   "amd.us": {
-   "mktCap": 789383544832,
+   "mktCap": 782928773120,
    "name": "Advanced Micro Devices, Inc.",
-   "price": 476.95,
+   "price": 473.05,
    "fair": 643.33,
    "fairLabel": "analyst target",
-   "gapPct": 34.9,
+   "gapPct": 36,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 47,
@@ -294,12 +294,12 @@
    }
   },
   "xom.us": {
-   "mktCap": 664260575232,
+   "mktCap": 660058996736,
    "name": "ExxonMobil Holdings Corporation",
-   "price": 162.84,
+   "price": 161.81,
    "fair": 183.39,
    "fairLabel": "analyst target",
-   "gapPct": 12.6,
+   "gapPct": 13.3,
    "ratingLabel": "buy",
    "rec": {
     "buy": 11,
@@ -308,12 +308,12 @@
    }
   },
   "jnj.us": {
-   "mktCap": 625419223040,
+   "mktCap": 620917555200,
    "name": "Johnson & Johnson",
-   "price": 259.8,
+   "price": 257.93,
    "fair": 285.76,
    "fairLabel": "analyst target",
-   "gapPct": 10,
+   "gapPct": 10.8,
    "ratingLabel": "buy",
    "rec": {
     "buy": 16,
@@ -322,12 +322,12 @@
    }
   },
   "ma.us": {
-   "mktCap": 595170099200,
+   "mktCap": 589368066048,
    "name": "Mastercard Incorporated",
-   "price": 683.18,
+   "price": 676.52,
    "fair": 734.78,
    "fairLabel": "analyst target",
-   "gapPct": 7.6,
+   "gapPct": 8.6,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 38,
@@ -335,19 +335,13 @@
     "sell": 1
    }
   },
-  "asmlf.us": {
-   "mktCap": 545759232000,
-   "name": "ASML Holding N.V.",
-   "price": 1416.02
-  },
   "csco.us": {
-   "mktCap": 532033372160,
+   "mktCap": 541613555712,
    "name": "Cisco Systems, Inc.",
-   "price": 134.95,
+   "price": 137.38,
    "fair": 129.04,
    "fairLabel": "analyst target",
-   "gapPct": -4.4,
-   "ratingLabel": "buy",
+   "gapPct": -6.1,
    "rec": {
     "buy": 18,
     "hold": 10,
@@ -355,12 +349,12 @@
    }
   },
   "asml.us": {
-   "mktCap": 530057297920,
+   "mktCap": 527124267008,
    "name": "ASML Holding N.V.",
-   "price": 1375.28,
-   "fair": 1950.24,
+   "price": 1367.67,
+   "fair": 1946.52,
    "fairLabel": "analyst target",
-   "gapPct": 41.8,
+   "gapPct": 42.3,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 38,
@@ -368,13 +362,18 @@
     "sell": 1
    }
   },
+  "asmlf.us": {
+   "mktCap": 525517062144,
+   "name": "ASML Holding N.V.",
+   "price": 1363.5
+  },
   "abbv.us": {
-   "mktCap": 521517531136,
+   "mktCap": 516126244864,
    "name": "AbbVie Inc.",
-   "price": 295.04,
+   "price": 291.99,
    "fair": 318.64,
    "fairLabel": "analyst target",
-   "gapPct": 8,
+   "gapPct": 9.1,
    "ratingLabel": "buy",
    "rec": {
     "buy": 24,
@@ -383,12 +382,12 @@
    }
   },
   "pltr.us": {
-   "mktCap": 502452518912,
+   "mktCap": 513030225920,
    "name": "Palantir Technologies Inc.",
-   "price": 208.53,
+   "price": 212.92,
    "fair": 224.84,
    "fairLabel": "analyst target",
-   "gapPct": 7.8,
+   "gapPct": 5.6,
    "ratingLabel": "buy",
    "rec": {
     "buy": 28,
@@ -397,17 +396,22 @@
    }
   },
   "idcby.us": {
-   "mktCap": 474704183296,
+   "mktCap": 477497950208,
    "name": "Industrial and Commercial Bank of China Limited",
-   "price": 20.39
+   "price": 20.51
+  },
+  "idcbf.us": {
+   "mktCap": 471011459072,
+   "name": "Industrial and Commercial Bank of China Limited",
+   "price": 1.01
   },
   "cost.us": {
-   "mktCap": 468992851968,
+   "mktCap": 467661553664,
    "name": "Costco Wholesale Corporation",
-   "price": 1056.83,
+   "price": 1053.83,
    "fair": 1119.47,
    "fairLabel": "analyst target",
-   "gapPct": 5.9,
+   "gapPct": 6.2,
    "ratingLabel": "buy",
    "rec": {
     "buy": 23,
@@ -415,10 +419,19 @@
     "sell": 2
    }
   },
-  "idcbf.us": {
-   "mktCap": 466347982848,
-   "name": "Industrial and Commercial Bank of China Limited",
-   "price": 1
+  "panw.us": {
+   "mktCap": 429317292032,
+   "name": "Palo Alto Networks, Inc.",
+   "price": 522.92,
+   "fair": 436.87,
+   "fairLabel": "analyst target",
+   "gapPct": -16.5,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 44,
+    "hold": 11,
+    "sell": 2
+   }
   },
   "ssnlf.us": {
    "mktCap": 424642772992,
@@ -426,12 +439,12 @@
    "price": 65.21
   },
   "cvx.us": {
-   "mktCap": 419773218816,
+   "mktCap": 415851151360,
    "name": "Chevron Corporation",
-   "price": 215.13,
+   "price": 213.12,
    "fair": 241.52,
    "fairLabel": "analyst target",
-   "gapPct": 12.3,
+   "gapPct": 13.3,
    "ratingLabel": "buy",
    "rec": {
     "buy": 21,
@@ -439,27 +452,13 @@
     "sell": 0
    }
   },
-  "panw.us": {
-   "mktCap": 416829898752,
-   "name": "Palo Alto Networks, Inc.",
-   "price": 507.71,
-   "fair": 436.18,
-   "fairLabel": "analyst target",
-   "gapPct": -14.1,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 45,
-    "hold": 10,
-    "sell": 2
-   }
-  },
   "ko.us": {
-   "mktCap": 407390126080,
+   "mktCap": 404852015104,
    "name": "The Coca-Cola Company",
-   "price": 94.7,
+   "price": 94.11,
    "fair": 101.36,
    "fairLabel": "analyst target",
-   "gapPct": 7,
+   "gapPct": 7.7,
    "ratingLabel": "buy",
    "rec": {
     "buy": 20,
@@ -468,12 +467,12 @@
    }
   },
   "pg.us": {
-   "mktCap": 406330540032,
+   "mktCap": 402946588672,
    "name": "The Procter & Gamble Company",
-   "price": 175.31,
+   "price": 173.85,
    "fair": 181.48,
    "fairLabel": "analyst target",
-   "gapPct": 3.5,
+   "gapPct": 4.4,
    "ratingLabel": "buy",
    "rec": {
     "buy": 16,
@@ -481,36 +480,36 @@
     "sell": 1
    }
   },
-  "tctzf.us": {
-   "mktCap": 398093680640,
-   "name": "Tencent Holdings Limited",
-   "price": 44.21
-  },
   "tcehy.us": {
-   "mktCap": 395752505344,
+   "mktCap": 400795074560,
    "name": "Tencent Holdings Limited",
-   "price": 43.95,
-   "fair": 83.8,
+   "price": 44.51,
+   "fair": 83.76,
    "fairLabel": "analyst target",
-   "gapPct": 90.7,
+   "gapPct": 88.2,
    "rec": {
     "buy": 4,
     "hold": 0,
     "sell": 0
    }
   },
+  "tctzf.us": {
+   "mktCap": 398453866496,
+   "name": "Tencent Holdings Limited",
+   "price": 44.25
+  },
   "rhhbf.us": {
-   "mktCap": 387427401728,
+   "mktCap": 382739251200,
    "name": "Roche Holding AG",
-   "price": 486.25
+   "price": 480.37
   },
   "rhhvf.us": {
-   "mktCap": 376870273024,
+   "mktCap": 374479978496,
    "name": "Roche Holding AG",
-   "price": 473,
-   "fair": 507.19,
+   "price": 470,
+   "fair": 504.64,
    "fairLabel": "analyst target",
-   "gapPct": 7.2,
+   "gapPct": 7.4,
    "rec": {
     "buy": 0,
     "hold": 1,
@@ -518,12 +517,12 @@
    }
   },
   "rhhby.us": {
-   "mktCap": 376519688192,
+   "mktCap": 373268905984,
    "name": "Roche Holding AG",
-   "price": 59.07,
+   "price": 58.56,
    "fair": 61.59,
    "fairLabel": "analyst target",
-   "gapPct": 4.3,
+   "gapPct": 5.2,
    "ratingLabel": "hold",
    "rec": {
     "buy": 2,
@@ -532,12 +531,12 @@
    }
   },
   "ge.us": {
-   "mktCap": 366292271104,
+   "mktCap": 363150868480,
    "name": "GE Aerospace",
-   "price": 354.47,
+   "price": 351.43,
    "fair": 379.27,
    "fairLabel": "analyst target",
-   "gapPct": 7,
+   "gapPct": 7.9,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 20,
@@ -546,12 +545,12 @@
    }
   },
   "orcl.us": {
-   "mktCap": 361852665856,
+   "mktCap": 356076093440,
    "name": "Oracle Corporation",
-   "price": 115.26,
+   "price": 113.42,
    "fair": 204.25,
    "fairLabel": "analyst target",
-   "gapPct": 77.2,
+   "gapPct": 80.1,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 37,
@@ -559,23 +558,23 @@
     "sell": 1
    }
   },
-  "cichy.us": {
-   "mktCap": 350675304448,
-   "name": "China Construction Bank Corporation",
-   "price": 26.81
-  },
   "cichf.us": {
-   "mktCap": 347928526848,
+   "mktCap": 355776528384,
    "name": "China Construction Bank Corporation",
-   "price": 1.33
+   "price": 1.36
+  },
+  "cichy.us": {
+   "mktCap": 354076098560,
+   "name": "China Construction Bank Corporation",
+   "price": 27.07
   },
   "mrk.us": {
-   "mktCap": 340401127424,
+   "mktCap": 338231689216,
    "name": "Merck & Co., Inc.",
-   "price": 138.08,
+   "price": 137.2,
    "fair": 161.38,
    "fairLabel": "analyst target",
-   "gapPct": 16.9,
+   "gapPct": 17.6,
    "ratingLabel": "buy",
    "rec": {
     "buy": 19,
@@ -584,12 +583,12 @@
    }
   },
   "hd.us": {
-   "mktCap": 329650438144,
+   "mktCap": 323793059840,
    "name": "The Home Depot, Inc.",
-   "price": 330.36,
+   "price": 324.49,
    "fair": 375.66,
    "fairLabel": "analyst target",
-   "gapPct": 13.7,
+   "gapPct": 15.8,
    "ratingLabel": "buy",
    "rec": {
     "buy": 22,
@@ -598,12 +597,12 @@
    }
   },
   "bac.us": {
-   "mktCap": 325620858880,
+   "mktCap": 322239758336,
    "name": "Bank of America Corporation",
-   "price": 47.19,
-   "fair": 61.2,
+   "price": 46.7,
+   "fair": 61.07,
    "fairLabel": "analyst target",
-   "gapPct": 29.7,
+   "gapPct": 30.8,
    "ratingLabel": "buy",
    "rec": {
     "buy": 21,
@@ -611,13 +610,18 @@
     "sell": 0
    }
   },
+  "acgby.us": {
+   "mktCap": 315684683776,
+   "name": "Agricultural Bank of China Limited",
+   "price": 22.55
+  },
   "unh.us": {
-   "mktCap": 317057597440,
+   "mktCap": 313159909376,
    "name": "UnitedHealth Group Incorporated",
-   "price": 353.85,
+   "price": 349.5,
    "fair": 464.69,
    "fairLabel": "analyst target",
-   "gapPct": 31.3,
+   "gapPct": 33,
    "ratingLabel": "buy",
    "rec": {
     "buy": 23,
@@ -625,18 +629,13 @@
     "sell": 0
    }
   },
-  "acgby.us": {
-   "mktCap": 311904894976,
-   "name": "Agricultural Bank of China Limited",
-   "price": 22.28
-  },
   "intc.us": {
-   "mktCap": 305612488704,
+   "mktCap": 300669534208,
    "name": "Intel Corporation",
-   "price": 57.5,
+   "price": 56.57,
    "fair": 86.81,
    "fairLabel": "analyst target",
-   "gapPct": 51,
+   "gapPct": 53.5,
    "ratingLabel": "buy",
    "rec": {
     "buy": 14,
@@ -645,35 +644,21 @@
    }
   },
   "pccyf.us": {
-   "mktCap": 303030665216,
+   "mktCap": 298103341056,
    "name": "PetroChina Company Limited",
-   "price": 1.23
+   "price": 1.21
   },
   "anet.us": {
-   "mktCap": 294019006464,
+   "mktCap": 294675972096,
    "name": "Arista Networks, Inc.",
-   "price": 232.72,
+   "price": 233.24,
    "fair": 249.65,
    "fairLabel": "analyst target",
-   "gapPct": 7.3,
+   "gapPct": 7,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 30,
     "hold": 0,
-    "sell": 0
-   }
-  },
-  "pm.us": {
-   "mktCap": 289395572736,
-   "name": "Philip Morris International Inc.",
-   "price": 185.67,
-   "fair": 212.5,
-   "fairLabel": "analyst target",
-   "gapPct": 14.5,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 12,
-    "hold": 5,
     "sell": 0
    }
   },
@@ -682,19 +667,32 @@
    "name": "Novartis AG",
    "price": 152.36
   },
+  "pm.us": {
+   "mktCap": 287540772864,
+   "name": "Philip Morris International Inc.",
+   "price": 184.48,
+   "fair": 212.5,
+   "fairLabel": "analyst target",
+   "gapPct": 15.2,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 12,
+    "hold": 5,
+    "sell": 0
+   }
+  },
   "acgbf.us": {
    "mktCap": 286986108928,
    "name": "Agricultural Bank of China Limited",
    "price": 0.82
   },
   "nvs.us": {
-   "mktCap": 285333258240,
+   "mktCap": 283935670272,
    "name": "Novartis AG",
-   "price": 151.08,
+   "price": 150.34,
    "fair": 162.1,
    "fairLabel": "analyst target",
-   "gapPct": 7.3,
-   "ratingLabel": "buy",
+   "gapPct": 7.8,
    "rec": {
     "buy": 6,
     "hold": 3,
@@ -702,12 +700,12 @@
    }
   },
   "rtx.us": {
-   "mktCap": 281979092992,
+   "mktCap": 282437910528,
    "name": "RTX Corporation",
-   "price": 208.96,
+   "price": 209.3,
    "fair": 227.8,
    "fairLabel": "analyst target",
-   "gapPct": 9,
+   "gapPct": 8.8,
    "ratingLabel": "buy",
    "rec": {
     "buy": 16,
@@ -715,13 +713,27 @@
     "sell": 0
    }
   },
+  "crwd.us": {
+   "mktCap": 280425332736,
+   "name": "CrowdStrike Holdings, Inc.",
+   "price": 272.1,
+   "fair": 257.89,
+   "fairLabel": "analyst target",
+   "gapPct": -5.2,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 41,
+    "hold": 9,
+    "sell": 1
+   }
+  },
   "shel.us": {
-   "mktCap": 277612625920,
+   "mktCap": 276282277888,
    "name": "Shell plc",
-   "price": 99.25,
+   "price": 98.8,
    "fair": 111.11,
    "fairLabel": "analyst target",
-   "gapPct": 12,
+   "gapPct": 12.5,
    "ratingLabel": "buy",
    "rec": {
     "buy": 8,
@@ -730,17 +742,17 @@
    }
   },
   "rydaf.us": {
-   "mktCap": 274563809280,
+   "mktCap": 273989238784,
    "name": "Shell plc",
-   "price": 49.08
+   "price": 48.99
   },
   "azn.us": {
-   "mktCap": 274048385024,
+   "mktCap": 272435429376,
    "name": "AstraZeneca PLC",
-   "price": 176.7,
+   "price": 175.66,
    "fair": 212.09,
    "fairLabel": "analyst target",
-   "gapPct": 20,
+   "gapPct": 20.7,
    "ratingLabel": "buy",
    "rec": {
     "buy": 10,
@@ -748,41 +760,13 @@
     "sell": 1
    }
   },
-  "crwd.us": {
-   "mktCap": 271180873728,
-   "name": "CrowdStrike Holdings, Inc.",
-   "price": 263.13,
-   "fair": 257.89,
-   "fairLabel": "analyst target",
-   "gapPct": -2,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 41,
-    "hold": 9,
-    "sell": 1
-   }
-  },
-  "tmo.us": {
-   "mktCap": 270346911744,
-   "name": "Thermo Fisher Scientific Inc.",
-   "price": 729.65,
-   "fair": 766.01,
-   "fairLabel": "analyst target",
-   "gapPct": 5,
-   "ratingLabel": "strong buy",
-   "rec": {
-    "buy": 25,
-    "hold": 4,
-    "sell": 1
-   }
-  },
   "ibm.us": {
-   "mktCap": 268896337920,
+   "mktCap": 269917061120,
    "name": "International Business Machines Corporation",
-   "price": 284.51,
+   "price": 285.59,
    "fair": 276.35,
    "fairLabel": "analyst target",
-   "gapPct": -2.9,
+   "gapPct": -3.2,
    "ratingLabel": "buy",
    "rec": {
     "buy": 13,
@@ -790,13 +774,40 @@
     "sell": 2
    }
   },
+  "tmo.us": {
+   "mktCap": 268546195456,
+   "name": "Thermo Fisher Scientific Inc.",
+   "price": 724.79,
+   "fair": 766.01,
+   "fairLabel": "analyst target",
+   "gapPct": 5.7,
+   "ratingLabel": "strong buy",
+   "rec": {
+    "buy": 25,
+    "hold": 4,
+    "sell": 1
+   }
+  },
+  "hsbc.us": {
+   "mktCap": 263902150656,
+   "name": "HSBC Holdings plc",
+   "price": 77.34,
+   "fair": 103.02,
+   "fairLabel": "analyst target",
+   "gapPct": 33.2,
+   "rec": {
+    "buy": 2,
+    "hold": 0,
+    "sell": 1
+   }
+  },
   "cat.us": {
-   "mktCap": 267235000320,
+   "mktCap": 262713966592,
    "name": "Caterpillar Inc.",
-   "price": 584,
+   "price": 574.12,
    "fair": 774.76,
    "fairLabel": "analyst target",
-   "gapPct": 32.7,
+   "gapPct": 34.9,
    "ratingLabel": "buy",
    "rec": {
     "buy": 18,
@@ -805,12 +816,12 @@
    }
   },
   "txn.us": {
-   "mktCap": 266830069760,
+   "mktCap": 262325174272,
    "name": "Texas Instruments Incorporated",
-   "price": 292.01,
+   "price": 287.08,
    "fair": 341.55,
    "fairLabel": "analyst target",
-   "gapPct": 17,
+   "gapPct": 19,
    "ratingLabel": "buy",
    "rec": {
     "buy": 21,
@@ -818,31 +829,36 @@
     "sell": 1
    }
   },
-  "hbcyf.us": {
-   "mktCap": 266176069632,
-   "name": "HSBC Holdings plc",
-   "price": 15.6
-  },
-  "hsbc.us": {
-   "mktCap": 265357066240,
-   "name": "HSBC Holdings plc",
-   "price": 77.76,
-   "fair": 103.02,
+  "tm.us": {
+   "mktCap": 260974821376,
+   "name": "Toyota Motor Corporation",
+   "price": 222.43,
+   "fair": 238.08,
    "fairLabel": "analyst target",
-   "gapPct": 32.5,
+   "gapPct": 7,
    "rec": {
-    "buy": 2,
-    "hold": 0,
-    "sell": 1
+    "buy": 3,
+    "hold": 1,
+    "sell": 0
    }
   },
+  "toyof.us": {
+   "mktCap": 259648995328,
+   "name": "Toyota Motor Corporation",
+   "price": 22.13
+  },
+  "nsrgf.us": {
+   "mktCap": 257787887616,
+   "name": "Nestlé S.A.",
+   "price": 100.22
+  },
   "ms.us": {
-   "mktCap": 260700078080,
+   "mktCap": 256917504000,
    "name": "Morgan Stanley",
-   "price": 166.79,
+   "price": 164.37,
    "fair": 208.91,
    "fairLabel": "analyst target",
-   "gapPct": 25.3,
+   "gapPct": 27.1,
    "ratingLabel": "buy",
    "rec": {
     "buy": 11,
@@ -850,54 +866,18 @@
     "sell": 0
    }
   },
-  "nflx.us": {
-   "mktCap": 258821718016,
-   "name": "Netflix, Inc.",
-   "price": 63.03,
-   "fair": 83.24,
-   "fairLabel": "analyst target",
-   "gapPct": 32.1,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 32,
-    "hold": 18,
-    "sell": 2
-   }
-  },
-  "tm.us": {
-   "mktCap": 257959477248,
-   "name": "Toyota Motor Corporation",
-   "price": 219.86,
-   "fair": 238.08,
-   "fairLabel": "analyst target",
-   "gapPct": 8.3,
-   "rec": {
-    "buy": 3,
-    "hold": 1,
-    "sell": 0
-   }
-  },
-  "amgn.us": {
-   "mktCap": 257792999424,
-   "name": "Amgen Inc.",
-   "price": 476.59,
-   "fair": 445.71,
-   "fairLabel": "analyst target",
-   "gapPct": -6.5,
-   "ratingLabel": "hold",
-   "rec": {
-    "buy": 13,
-    "hold": 17,
-    "sell": 5
-   }
+  "hbcyf.us": {
+   "mktCap": 256599965696,
+   "name": "HSBC Holdings plc",
+   "price": 15.04
   },
   "nsrgy.us": {
-   "mktCap": 257479213056,
+   "mktCap": 256244547584,
    "name": "Nestlé S.A.",
-   "price": 100.1,
+   "price": 99.62,
    "fair": 108.4,
    "fairLabel": "analyst target",
-   "gapPct": 8.3,
+   "gapPct": 8.8,
    "ratingLabel": "hold",
    "rec": {
     "buy": 2,
@@ -905,41 +885,64 @@
     "sell": 1
    }
   },
-  "toyof.us": {
-   "mktCap": 256246464512,
-   "name": "Toyota Motor Corporation",
-   "price": 21.84
+  "amgn.us": {
+   "mktCap": 255791644672,
+   "name": "Amgen Inc.",
+   "price": 472.89,
+   "fair": 445.71,
+   "fairLabel": "analyst target",
+   "gapPct": -5.7,
+   "ratingLabel": "hold",
+   "rec": {
+    "buy": 13,
+    "hold": 17,
+    "sell": 5
+   }
+  },
+  "nflx.us": {
+   "mktCap": 255741984768,
+   "name": "Netflix, Inc.",
+   "price": 62.28,
+   "fair": 83.24,
+   "fairLabel": "analyst target",
+   "gapPct": 33.7,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 32,
+    "hold": 18,
+    "sell": 2
+   }
   },
   "lrlcy.us": {
-   "mktCap": 255724535808,
+   "mktCap": 255031214080,
    "name": "L'Oréal S.A.",
-   "price": 95.9,
+   "price": 95.64,
    "fair": 108.67,
    "fairLabel": "analyst target",
-   "gapPct": 13.3,
+   "gapPct": 13.6,
    "rec": {
     "buy": 4,
     "hold": 0,
     "sell": 0
    }
   },
-  "lrlcf.us": {
-   "mktCap": 253377953792,
-   "name": "L'Oréal S.A.",
-   "price": 475.1
+  "bachy.us": {
+   "mktCap": 251583447040,
+   "name": "Bank of China Limited",
+   "price": 19.52
   },
-  "nsrgf.us": {
-   "mktCap": 253209329664,
-   "name": "Nestlé S.A.",
-   "price": 98.44
+  "lrlcf.us": {
+   "mktCap": 250658045952,
+   "name": "L'Oréal S.A.",
+   "price": 470
   },
   "ry.us": {
-   "mktCap": 252227567616,
+   "mktCap": 250438909952,
    "name": "Royal Bank of Canada",
-   "price": 183.32,
-   "fair": 200.56,
+   "price": 182.02,
+   "fair": 200.6,
    "fairLabel": "analyst target",
-   "gapPct": 9.4,
+   "gapPct": 10.2,
    "ratingLabel": "buy",
    "rec": {
     "buy": 9,
@@ -947,18 +950,13 @@
     "sell": 0
    }
   },
-  "bachy.us": {
-   "mktCap": 250552369152,
-   "name": "Bank of China Limited",
-   "price": 19.44
-  },
   "sap.us": {
-   "mktCap": 238331641856,
+   "mktCap": 238550941696,
    "name": "SAP SE",
-   "price": 206.49,
+   "price": 206.68,
    "fair": 283.75,
    "fairLabel": "analyst target",
-   "gapPct": 37.4,
+   "gapPct": 37.3,
    "ratingLabel": "buy",
    "rec": {
     "buy": 13,
@@ -967,12 +965,12 @@
    }
   },
   "wfc.us": {
-   "mktCap": 238136803328,
+   "mktCap": 235585224704,
    "name": "Wells Fargo & Company",
-   "price": 79.33,
+   "price": 78.48,
    "fair": 96.96,
    "fairLabel": "analyst target",
-   "gapPct": 22.2,
+   "gapPct": 23.5,
    "ratingLabel": "buy",
    "rec": {
     "buy": 21,
@@ -981,22 +979,17 @@
    }
   },
   "sapgf.us": {
-   "mktCap": 237512163328,
+   "mktCap": 233426288640,
    "name": "SAP SE",
-   "price": 205.78
-  },
-  "bachf.us": {
-   "mktCap": 235215060992,
-   "name": "Bank of China Limited",
-   "price": 0.73
+   "price": 202.24
   },
   "lin.us": {
-   "mktCap": 235032526848,
+   "mktCap": 232420343808,
    "name": "Linde plc",
-   "price": 511.96,
+   "price": 506.27,
    "fair": 558.72,
    "fairLabel": "analyst target",
-   "gapPct": 9.1,
+   "gapPct": 10.4,
    "ratingLabel": "buy",
    "rec": {
     "buy": 24,
@@ -1005,12 +998,12 @@
    }
   },
   "gs.us": {
-   "mktCap": 234676158464,
+   "mktCap": 231676428288,
    "name": "The Goldman Sachs Group, Inc.",
-   "price": 813.62,
+   "price": 803.22,
    "fair": 1010.52,
    "fairLabel": "analyst target",
-   "gapPct": 24.2,
+   "gapPct": 25.8,
    "ratingLabel": "buy",
    "rec": {
     "buy": 10,
@@ -1018,13 +1011,27 @@
     "sell": 0
    }
   },
+  "dis.us": {
+   "mktCap": 230344884224,
+   "name": "The Walt Disney Company",
+   "price": 134.86,
+   "fair": 140.26,
+   "fairLabel": "analyst target",
+   "gapPct": 4,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 29,
+    "hold": 4,
+    "sell": 1
+   }
+  },
   "amat.us": {
-   "mktCap": 234595500032,
+   "mktCap": 229156454400,
    "name": "Applied Materials, Inc.",
-   "price": 298.04,
+   "price": 291.13,
    "fair": 539.69,
    "fairLabel": "analyst target",
-   "gapPct": 81.1,
+   "gapPct": 85.4,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 33,
@@ -1032,27 +1039,13 @@
     "sell": 0
    }
   },
-  "dis.us": {
-   "mktCap": 231438024704,
-   "name": "The Walt Disney Company",
-   "price": 135.5,
-   "fair": 139.9,
-   "fairLabel": "analyst target",
-   "gapPct": 3.2,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 28,
-    "hold": 4,
-    "sell": 1
-   }
-  },
   "shop.us": {
-   "mktCap": 228074618880,
+   "mktCap": 226505064448,
    "name": "Shopify Inc.",
-   "price": 177.28,
-   "fair": 177.72,
+   "price": 176.06,
+   "fair": 177.92,
    "fairLabel": "analyst target",
-   "gapPct": 0.2,
+   "gapPct": 1.1,
    "ratingLabel": "buy",
    "rec": {
     "buy": 43,
@@ -1060,27 +1053,18 @@
     "sell": 2
    }
   },
-  "lrcx.us": {
-   "mktCap": 226374762496,
-   "name": "Lam Research Corporation",
-   "price": 181.22,
-   "fair": 327.23,
-   "fairLabel": "analyst target",
-   "gapPct": 80.6,
-   "ratingLabel": "strong buy",
-   "rec": {
-    "buy": 30,
-    "hold": 4,
-    "sell": 0
-   }
+  "bachf.us": {
+   "mktCap": 225548681216,
+   "name": "Bank of China Limited",
+   "price": 0.7
   },
   "dell.us": {
-   "mktCap": 222713217024,
+   "mktCap": 224072515584,
    "name": "Dell Technologies Inc.",
-   "price": 357.18,
+   "price": 359.36,
    "fair": 474.65,
    "fairLabel": "analyst target",
-   "gapPct": 32.9,
+   "gapPct": 32.1,
    "ratingLabel": "buy",
    "rec": {
     "buy": 20,
@@ -1088,13 +1072,32 @@
     "sell": 0
    }
   },
-  "siegy.us": {
-   "mktCap": 214270541824,
+  "lrcx.us": {
+   "mktCap": 219654209536,
+   "name": "Lam Research Corporation",
+   "price": 175.84,
+   "fair": 327.23,
+   "fairLabel": "analyst target",
+   "gapPct": 86.1,
+   "ratingLabel": "strong buy",
+   "rec": {
+    "buy": 30,
+    "hold": 4,
+    "sell": 0
+   }
+  },
+  "smawf.us": {
+   "mktCap": 216937644032,
    "name": "Siemens Aktiengesellschaft",
-   "price": 140.19,
+   "price": 283.87
+  },
+  "siegy.us": {
+   "mktCap": 215065329664,
+   "name": "Siemens Aktiengesellschaft",
+   "price": 140.71,
    "fair": 169.6,
    "fairLabel": "analyst target",
-   "gapPct": 21,
+   "gapPct": 20.5,
    "ratingLabel": "buy",
    "rec": {
     "buy": 3,
@@ -1102,13 +1105,18 @@
     "sell": 0
    }
   },
+  "mbfjf.us": {
+   "mktCap": 214617309184,
+   "name": "Mitsubishi UFJ Financial Group, Inc.",
+   "price": 19.09
+  },
   "gev.us": {
-   "mktCap": 214200500224,
+   "mktCap": 213607628800,
    "name": "GE Vernova Inc.",
-   "price": 809.29,
+   "price": 807.05,
    "fair": 1097.46,
    "fairLabel": "analyst target",
-   "gapPct": 35.6,
+   "gapPct": 36,
    "ratingLabel": "buy",
    "rec": {
     "buy": 30,
@@ -1116,27 +1124,13 @@
     "sell": 1
    }
   },
-  "mufg.us": {
-   "mktCap": 213605498880,
-   "name": "Mitsubishi UFJ Financial Group, Inc.",
-   "price": 19,
-   "fair": 23.77,
-   "fairLabel": "analyst target",
-   "gapPct": 25.1,
-   "ratingLabel": "strong buy",
-   "rec": {
-    "buy": 2,
-    "hold": 0,
-    "sell": 0
-   }
-  },
   "vz.us": {
-   "mktCap": 213239578624,
+   "mktCap": 212327759872,
    "name": "Verizon Communications Inc.",
-   "price": 51.45,
+   "price": 51.23,
    "fair": 50.32,
    "fairLabel": "analyst target",
-   "gapPct": -2.2,
+   "gapPct": -1.8,
    "ratingLabel": "buy",
    "rec": {
     "buy": 10,
@@ -1144,51 +1138,46 @@
     "sell": 2
    }
   },
-  "smawf.us": {
-   "mktCap": 213131870208,
-   "name": "Siemens Aktiengesellschaft",
-   "price": 278.89
-  },
-  "mbfjf.us": {
-   "mktCap": 212818526208,
+  "mufg.us": {
+   "mktCap": 212256407552,
    "name": "Mitsubishi UFJ Financial Group, Inc.",
-   "price": 18.93
+   "price": 18.88,
+   "fair": 23.77,
+   "fairLabel": "analyst target",
+   "gapPct": 25.9,
+   "ratingLabel": "strong buy",
+   "rec": {
+    "buy": 2,
+    "hold": 0,
+    "sell": 0
+   }
+  },
+  "babaf.us": {
+   "mktCap": 204638552064,
+   "name": "Alibaba Group Holding Limited",
+   "price": 10.28
   },
   "gild.us": {
-   "mktCap": 205759758336,
+   "mktCap": 204147326976,
    "name": "Gilead Sciences, Inc.",
-   "price": 165.89,
+   "price": 164.59,
    "fair": 178.5,
    "fairLabel": "analyst target",
-   "gapPct": 7.6,
+   "gapPct": 8.5,
    "ratingLabel": "buy",
    "rec": {
     "buy": 22,
-    "hold": 7,
-    "sell": 0
-   }
-  },
-  "axp.us": {
-   "mktCap": 205095026688,
-   "name": "American Express Company",
-   "price": 305.86,
-   "fair": 364.29,
-   "fairLabel": "analyst target",
-   "gapPct": 19.1,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 15,
-    "hold": 14,
-    "sell": 0
+    "hold": 6,
+    "sell": 1
    }
   },
   "mcd.us": {
-   "mktCap": 204776407040,
+   "mktCap": 203774181376,
    "name": "McDonald's Corporation",
-   "price": 290.14,
+   "price": 288.72,
    "fair": 298.7,
    "fairLabel": "analyst target",
-   "gapPct": 3,
+   "gapPct": 3.5,
    "ratingLabel": "buy",
    "rec": {
     "buy": 17,
@@ -1197,12 +1186,12 @@
    }
   },
   "baba.us": {
-   "mktCap": 203344003072,
+   "mktCap": 203095064576,
    "name": "Alibaba Group Holding Limited",
-   "price": 81.68,
-   "fair": 154.6,
+   "price": 81.58,
+   "fair": 154.53,
    "fairLabel": "analyst target",
-   "gapPct": 89.3,
+   "gapPct": 89.4,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 37,
@@ -1210,18 +1199,32 @@
     "sell": 1
    }
   },
-  "babaf.us": {
-   "mktCap": 202149019648,
-   "name": "Alibaba Group Holding Limited",
-   "price": 10.15
+  "axp.us": {
+   "mktCap": 202151313408,
+   "name": "American Express Company",
+   "price": 301.47,
+   "fair": 364.5,
+   "fairLabel": "analyst target",
+   "gapPct": 20.9,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 15,
+    "hold": 14,
+    "sell": 0
+   }
+  },
+  "idexf.us": {
+   "mktCap": 198239191040,
+   "name": "Industria de Diseño Textil, S.A.",
+   "price": 63.64
   },
   "idexy.us": {
-   "mktCap": 198488391680,
+   "mktCap": 197117788160,
    "name": "Industria de Diseño Textil, S.A.",
-   "price": 15.93,
+   "price": 15.82,
    "fair": 18.7,
    "fairLabel": "analyst target",
-   "gapPct": 17.4,
+   "gapPct": 18.2,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 1,
@@ -1229,18 +1232,59 @@
     "sell": 0
    }
   },
-  "idexf.us": {
-   "mktCap": 197086642176,
-   "name": "Industria de Diseño Textil, S.A.",
-   "price": 63.27
+  "alizf.us": {
+   "mktCap": 194393980928,
+   "name": "Allianz SE",
+   "price": 521.11
+  },
+  "abt.us": {
+   "mktCap": 193007583232,
+   "name": "Abbott Laboratories",
+   "price": 111.44,
+   "fair": 119.35,
+   "fairLabel": "analyst target",
+   "gapPct": 7.1,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 24,
+    "hold": 5,
+    "sell": 0
+   }
+  },
+  "alizy.us": {
+   "mktCap": 192674299904,
+   "name": "Allianz SE",
+   "price": 51.65,
+   "fair": 63.43,
+   "fairLabel": "analyst target",
+   "gapPct": 22.8,
+   "rec": {
+    "buy": 1,
+    "hold": 0,
+    "sell": 1
+   }
+  },
+  "well.us": {
+   "mktCap": 192000376832,
+   "name": "Welltower Inc.",
+   "price": 261.72,
+   "fair": 270.18,
+   "fairLabel": "analyst target",
+   "gapPct": 3.2,
+   "ratingLabel": "buy",
+   "rec": {
+    "buy": 19,
+    "hold": 2,
+    "sell": 1
+   }
   },
   "aph.us": {
-   "mktCap": 193540702208,
+   "mktCap": 191985074176,
    "name": "Amphenol Corporation",
-   "price": 78.38,
+   "price": 77.75,
    "fair": 109.68,
    "fairLabel": "analyst target",
-   "gapPct": 39.9,
+   "gapPct": 41.1,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 17,
@@ -1248,56 +1292,10 @@
     "sell": 0
    }
   },
-  "lvmuy.us": {
-   "mktCap": 193406418944,
-   "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
-   "price": 78.84,
-   "fair": 95.9,
-   "fairLabel": "analyst target",
-   "gapPct": 21.6,
-   "rec": {
-    "buy": 1,
-    "hold": 2,
-    "sell": 0
-   }
-  },
-  "pep.us": {
-   "mktCap": 193304838144,
-   "name": "PepsiCo, Inc.",
-   "price": 141.85,
-   "fair": 141.55,
-   "fairLabel": "analyst target",
-   "gapPct": -0.2,
-   "ratingLabel": "hold",
-   "rec": {
-    "buy": 4,
-    "hold": 20,
-    "sell": 2
-   }
-  },
-  "bhplf.us": {
-   "mktCap": 193152237568,
-   "name": "BHP Group Limited",
-   "price": 38
-  },
   "lvmhf.us": {
-   "mktCap": 193062977536,
+   "mktCap": 191782436864,
    "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
-   "price": 393.5
-  },
-  "well.us": {
-   "mktCap": 192998064128,
-   "name": "Welltower Inc.",
-   "price": 263.08,
-   "fair": 270.18,
-   "fairLabel": "analyst target",
-   "gapPct": 2.7,
-   "ratingLabel": "buy",
-   "rec": {
-    "buy": 19,
-    "hold": 2,
-    "sell": 1
-   }
+   "price": 390.89
   }
  }
 }
