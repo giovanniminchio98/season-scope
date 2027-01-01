@@ -1,172 +1,157 @@
 {
- "updatedAt": "2026-12-31T11:18:51.256Z",
+ "updatedAt": "2027-01-01T11:29:23.313Z",
  "source": "yahoo-screener",
  "ranked": true,
  "stocks": [
   {
    "t": "aapl.us",
    "n": "Apple Inc.",
-   "mktCap": 4940651560960
+   "mktCap": 4902140510208
   },
   {
    "t": "googl.us",
    "n": "Alphabet Inc.",
-   "mktCap": 3467522342912
-  },
-  {
-   "t": "msft.us",
-   "n": "Microsoft Corporation",
-   "mktCap": 3432164360192
+   "mktCap": 3457687486464
   },
   {
    "t": "goog.us",
    "n": "Alphabet Inc.",
-   "mktCap": 3422526636032
+   "mktCap": 3413797765120
+  },
+  {
+   "t": "msft.us",
+   "n": "Microsoft Corporation",
+   "mktCap": 3396072898560
   },
   {
    "t": "nvda.us",
    "n": "NVIDIA Corporation",
-   "mktCap": 3280079945728
+   "mktCap": 3236400201728
   },
   {
    "t": "amzn.us",
    "n": "Amazon.com, Inc.",
-   "mktCap": 2939443478528
+   "mktCap": 2919763279872
   },
   {
    "t": "spcx.us",
    "n": "Space Exploration Technologies Corp.",
-   "mktCap": 2050740715520
+   "mktCap": 2068939276288
   },
   {
    "t": "ant.us",
-   "n": "Anthropic, PBC",
-   "mktCap": 2050041970688
+   "n": "Anthropic, PBC Class A Common Stock",
+   "mktCap": 1934153220096
   },
   {
    "t": "avgo.us",
    "n": "Broadcom Inc.",
-   "mktCap": 1883403714560
+   "mktCap": 1850681327616
   },
   {
    "t": "meta.us",
    "n": "Meta Platforms, Inc.",
-   "mktCap": 1802635706368
+   "mktCap": 1797369888768
   },
   {
    "t": "tsm.us",
    "n": "Taiwan Semiconductor Manufacturing Company Limited",
-   "mktCap": 1770558193664
+   "mktCap": 1758681104384
   },
   {
    "t": "tsla.us",
    "n": "Tesla, Inc.",
-   "mktCap": 1531851833344
+   "mktCap": 1541536088064
   },
   {
    "t": "brk-b.us",
    "n": "Berkshire Hathaway Inc.",
-   "mktCap": 1256355659776
+   "mktCap": 1247114035200
   },
   {
    "t": "brk-a.us",
    "n": "Berkshire Hathaway Inc.",
-   "mktCap": 1255250853888
+   "mktCap": 1245676306432
   },
   {
    "t": "lly.us",
    "n": "Eli Lilly and Company",
-   "mktCap": 1192930312192
+   "mktCap": 1181778182144
   },
   {
    "t": "wmt.us",
    "n": "Walmart Inc.",
-   "mktCap": 976347398144
-  },
-  {
-   "t": "v.us",
-   "n": "Visa Inc.",
-   "mktCap": 826089537536
+   "mktCap": 975634694144
   },
   {
    "t": "skhy.us",
    "n": "SK hynix Inc.",
-   "mktCap": 818565152768
+   "mktCap": 812641681408
   },
   {
    "t": "jpm.us",
    "n": "JPMorgan Chase & Co.",
-   "mktCap": 818512003072
+   "mktCap": 810731044864
   },
   {
-   "t": "mu.us",
-   "n": "Micron Technology, Inc.",
-   "mktCap": 789446000640
+   "t": "v.us",
+   "n": "Visa Inc.",
+   "mktCap": 809553231872
   },
   {
    "t": "amd.us",
    "n": "Advanced Micro Devices, Inc.",
-   "mktCap": 782928773120
+   "mktCap": 771872915456
+  },
+  {
+   "t": "mu.us",
+   "n": "Micron Technology, Inc.",
+   "mktCap": 768879427584
   },
   {
    "t": "xom.us",
    "n": "ExxonMobil Holdings Corporation",
-   "mktCap": 660058996736
+   "mktCap": 667891073024
   },
   {
    "t": "jnj.us",
    "n": "Johnson & Johnson",
-   "mktCap": 620917555200
+   "mktCap": 618895376384
   },
   {
    "t": "ma.us",
    "n": "Mastercard Incorporated",
-   "mktCap": 589368066048
+   "mktCap": 578112454656
   },
   {
    "t": "csco.us",
    "n": "Cisco Systems, Inc.",
-   "mktCap": 541613555712
-  },
-  {
-   "t": "asml.us",
-   "n": "ASML Holding N.V.",
-   "mktCap": 527124267008
+   "mktCap": 529510203392
   },
   {
    "t": "asmlf.us",
    "n": "ASML Holding N.V.",
-   "mktCap": 525517062144
+   "mktCap": 528214982656
+  },
+  {
+   "t": "asml.us",
+   "n": "ASML Holding N.V.",
+   "mktCap": 521967403008
   },
   {
    "t": "abbv.us",
    "n": "AbbVie Inc.",
-   "mktCap": 516126244864
+   "mktCap": 513987444736
   },
   {
    "t": "pltr.us",
    "n": "Palantir Technologies Inc.",
-   "mktCap": 513030225920
-  },
-  {
-   "t": "idcby.us",
-   "n": "Industrial and Commercial Bank of China Limited",
-   "mktCap": 477497950208
-  },
-  {
-   "t": "idcbf.us",
-   "n": "Industrial and Commercial Bank of China Limited",
-   "mktCap": 471011459072
+   "mktCap": 507295596544
   },
   {
    "t": "cost.us",
    "n": "Costco Wholesale Corporation",
-   "mktCap": 467661553664
-  },
-  {
-   "t": "panw.us",
-   "n": "Palo Alto Networks, Inc.",
-   "mktCap": 429317292032
+   "mktCap": 466569887744
   },
   {
    "t": "ssnlf.us",
@@ -174,274 +159,279 @@
    "mktCap": 424642772992
   },
   {
+   "t": "panw.us",
+   "n": "Palo Alto Networks, Inc.",
+   "mktCap": 422133563392
+  },
+  {
    "t": "cvx.us",
    "n": "Chevron Corporation",
-   "mktCap": 415851151360
-  },
-  {
-   "t": "ko.us",
-   "n": "The Coca-Cola Company",
-   "mktCap": 404852015104
-  },
-  {
-   "t": "pg.us",
-   "n": "The Procter & Gamble Company",
-   "mktCap": 402946588672
-  },
-  {
-   "t": "tcehy.us",
-   "n": "Tencent Holdings Limited",
-   "mktCap": 400795074560
+   "mktCap": 421217107968
   },
   {
    "t": "tctzf.us",
    "n": "Tencent Holdings Limited",
-   "mktCap": 398453866496
+   "mktCap": 402235785216
+  },
+  {
+   "t": "tcehy.us",
+   "n": "Tencent Holdings Limited",
+   "mktCap": 401155260416
+  },
+  {
+   "t": "ko.us",
+   "n": "The Coca-Cola Company",
+   "mktCap": 401109352448
+  },
+  {
+   "t": "pg.us",
+   "n": "The Procter & Gamble Company",
+   "mktCap": 400118906880
   },
   {
    "t": "rhhbf.us",
    "n": "Roche Holding AG",
-   "mktCap": 382739251200
+   "mktCap": 384837910528
   },
   {
    "t": "rhhvf.us",
    "n": "Roche Holding AG",
-   "mktCap": 374479978496
+   "mktCap": 382535270400
+  },
+  {
+   "t": "idcbf.us",
+   "n": "Industrial and Commercial Bank of China Limited",
+   "mktCap": 381632937984
+  },
+  {
+   "t": "idcby.us",
+   "n": "Industrial and Commercial Bank of China Limited",
+   "mktCap": 380165128192
   },
   {
    "t": "rhhby.us",
    "n": "Roche Holding AG",
-   "mktCap": 373268905984
-  },
-  {
-   "t": "ge.us",
-   "n": "GE Aerospace",
-   "mktCap": 363150868480
-  },
-  {
-   "t": "orcl.us",
-   "n": "Oracle Corporation",
-   "mktCap": 356076093440
+   "mktCap": 370273058816
   },
   {
    "t": "cichf.us",
    "n": "China Construction Bank Corporation",
-   "mktCap": 355776528384
+   "mktCap": 366240530432
   },
   {
    "t": "cichy.us",
    "n": "China Construction Bank Corporation",
-   "mktCap": 354076098560
+   "mktCap": 357738512384
+  },
+  {
+   "t": "ge.us",
+   "n": "GE Aerospace",
+   "mktCap": 352331661312
+  },
+  {
+   "t": "orcl.us",
+   "n": "Oracle Corporation",
+   "mktCap": 348604203008
   },
   {
    "t": "mrk.us",
    "n": "Merck & Co., Inc.",
-   "mktCap": 338231689216
-  },
-  {
-   "t": "hd.us",
-   "n": "The Home Depot, Inc.",
-   "mktCap": 323793059840
-  },
-  {
-   "t": "bac.us",
-   "n": "Bank of America Corporation",
-   "mktCap": 322239758336
+   "mktCap": 338700107776
   },
   {
    "t": "acgby.us",
    "n": "Agricultural Bank of China Limited",
-   "mktCap": 315684683776
+   "mktCap": 336901079040
+  },
+  {
+   "t": "bac.us",
+   "n": "Bank of America Corporation",
+   "mktCap": 320790724608
+  },
+  {
+   "t": "hd.us",
+   "n": "The Home Depot, Inc.",
+   "mktCap": 319173001216
   },
   {
    "t": "unh.us",
    "n": "UnitedHealth Group Incorporated",
-   "mktCap": 313159909376
-  },
-  {
-   "t": "intc.us",
-   "n": "Intel Corporation",
-   "mktCap": 300669534208
-  },
-  {
-   "t": "pccyf.us",
-   "n": "PetroChina Company Limited",
-   "mktCap": 298103341056
-  },
-  {
-   "t": "anet.us",
-   "n": "Arista Networks, Inc.",
-   "mktCap": 294675972096
-  },
-  {
-   "t": "nvsef.us",
-   "n": "Novartis AG",
-   "mktCap": 287750684672
-  },
-  {
-   "t": "pm.us",
-   "n": "Philip Morris International Inc.",
-   "mktCap": 287540772864
+   "mktCap": 313697501184
   },
   {
    "t": "acgbf.us",
    "n": "Agricultural Bank of China Limited",
-   "mktCap": 286986108928
+   "mktCap": 303447834624
+  },
+  {
+   "t": "pccyf.us",
+   "n": "PetroChina Company Limited",
+   "mktCap": 300567003136
+  },
+  {
+   "t": "intc.us",
+   "n": "Intel Corporation",
+   "mktCap": 295088783360
+  },
+  {
+   "t": "anet.us",
+   "n": "Arista Networks, Inc.",
+   "mktCap": 288081018880
+  },
+  {
+   "t": "pm.us",
+   "n": "Philip Morris International Inc.",
+   "mktCap": 286402969600
   },
   {
    "t": "nvs.us",
    "n": "Novartis AG",
-   "mktCap": 283935670272
+   "mktCap": 282764738560
   },
   {
    "t": "rtx.us",
    "n": "RTX Corporation",
-   "mktCap": 282437910528
+   "mktCap": 280224825344
+  },
+  {
+   "t": "nvsef.us",
+   "n": "Novartis AG",
+   "mktCap": 279818469376
   },
   {
    "t": "crwd.us",
    "n": "CrowdStrike Holdings, Inc.",
-   "mktCap": 280425332736
+   "mktCap": 277817917440
   },
   {
    "t": "shel.us",
    "n": "Shell plc",
-   "mktCap": 276282277888
+   "mktCap": 277471297536
   },
   {
    "t": "rydaf.us",
    "n": "Shell plc",
-   "mktCap": 273989238784
+   "mktCap": 275402686464
   },
   {
    "t": "azn.us",
    "n": "AstraZeneca PLC",
-   "mktCap": 272435429376
-  },
-  {
-   "t": "ibm.us",
-   "n": "International Business Machines Corporation",
-   "mktCap": 269917061120
+   "mktCap": 272109731840
   },
   {
    "t": "tmo.us",
    "n": "Thermo Fisher Scientific Inc.",
-   "mktCap": 268546195456
+   "mktCap": 266904813568
+  },
+  {
+   "t": "ibm.us",
+   "n": "International Business Machines Corporation",
+   "mktCap": 263896645632
   },
   {
    "t": "hsbc.us",
    "n": "HSBC Holdings plc",
-   "mktCap": 263902150656
-  },
-  {
-   "t": "cat.us",
-   "n": "Caterpillar Inc.",
-   "mktCap": 262713966592
-  },
-  {
-   "t": "txn.us",
-   "n": "Texas Instruments Incorporated",
-   "mktCap": 262325174272
+   "mktCap": 262489276416
   },
   {
    "t": "tm.us",
    "n": "Toyota Motor Corporation",
-   "mktCap": 260974821376
+   "mktCap": 260740169728
   },
   {
-   "t": "toyof.us",
-   "n": "Toyota Motor Corporation",
-   "mktCap": 259648995328
-  },
-  {
-   "t": "nsrgf.us",
-   "n": "Nestlé S.A.",
-   "mktCap": 257787887616
-  },
-  {
-   "t": "ms.us",
-   "n": "Morgan Stanley",
-   "mktCap": 256917504000
+   "t": "cat.us",
+   "n": "Caterpillar Inc.",
+   "mktCap": 259794518016
   },
   {
    "t": "hbcyf.us",
    "n": "HSBC Holdings plc",
-   "mktCap": 256599965696
+   "mktCap": 259486679040
   },
   {
-   "t": "nsrgy.us",
-   "n": "Nestlé S.A.",
-   "mktCap": 256244547584
+   "t": "txn.us",
+   "n": "Texas Instruments Incorporated",
+   "mktCap": 259163521024
   },
   {
-   "t": "amgn.us",
-   "n": "Amgen Inc.",
-   "mktCap": 255791644672
+   "t": "toyof.us",
+   "n": "Toyota Motor Corporation",
+   "mktCap": 259062366208
   },
   {
    "t": "nflx.us",
    "n": "Netflix, Inc.",
-   "mktCap": 255741984768
+   "mktCap": 255988367360
+  },
+  {
+   "t": "ms.us",
+   "n": "Morgan Stanley",
+   "mktCap": 255510773760
+  },
+  {
+   "t": "nsrgy.us",
+   "n": "Nestlé S.A.",
+   "mktCap": 254958436352
+  },
+  {
+   "t": "amgn.us",
+   "n": "Amgen Inc.",
+   "mktCap": 254406885376
   },
   {
    "t": "lrlcy.us",
    "n": "L'Oréal S.A.",
-   "mktCap": 255031214080
+   "mktCap": 253457940480
   },
   {
    "t": "bachy.us",
    "n": "Bank of China Limited",
-   "mktCap": 251583447040
+   "mktCap": 252485648384
+  },
+  {
+   "t": "nsrgf.us",
+   "n": "Nestlé S.A.",
+   "mktCap": 252077555712
   },
   {
    "t": "lrlcf.us",
    "n": "L'Oréal S.A.",
-   "mktCap": 250658045952
+   "mktCap": 251244691456
   },
   {
    "t": "ry.us",
    "n": "Royal Bank of Canada",
-   "mktCap": 250438909952
+   "mktCap": 247109255168
   },
   {
    "t": "sap.us",
    "n": "SAP SE",
-   "mktCap": 238550941696
-  },
-  {
-   "t": "wfc.us",
-   "n": "Wells Fargo & Company",
-   "mktCap": 235585224704
+   "mktCap": 236888899584
   },
   {
    "t": "sapgf.us",
    "n": "SAP SE",
-   "mktCap": 233426288640
+   "mktCap": 236611878912
   },
   {
-   "t": "lin.us",
-   "n": "Linde plc",
-   "mktCap": 232420343808
+   "t": "wfc.us",
+   "n": "Wells Fargo & Company",
+   "mktCap": 234324426752
   },
   {
    "t": "gs.us",
    "n": "The Goldman Sachs Group, Inc.",
-   "mktCap": 231676428288
+   "mktCap": 229888147456
+  },
+  {
+   "t": "lin.us",
+   "n": "Linde plc",
+   "mktCap": 229137891328
   },
   {
    "t": "dis.us",
    "n": "The Walt Disney Company",
-   "mktCap": 230344884224
-  },
-  {
-   "t": "amat.us",
-   "n": "Applied Materials, Inc.",
-   "mktCap": 229156454400
-  },
-  {
-   "t": "shop.us",
-   "n": "Shopify Inc.",
-   "mktCap": 226505064448
+   "mktCap": 227372908544
   },
   {
    "t": "bachf.us",
@@ -449,59 +439,69 @@
    "mktCap": 225548681216
   },
   {
+   "t": "amat.us",
+   "n": "Applied Materials, Inc.",
+   "mktCap": 225307377664
+  },
+  {
    "t": "dell.us",
    "n": "Dell Technologies Inc.",
-   "mktCap": 224072515584
+   "mktCap": 222975098880
+  },
+  {
+   "t": "shop.us",
+   "n": "Shopify Inc.",
+   "mktCap": 221423304704
   },
   {
    "t": "lrcx.us",
    "n": "Lam Research Corporation",
-   "mktCap": 219654209536
-  },
-  {
-   "t": "smawf.us",
-   "n": "Siemens Aktiengesellschaft",
-   "mktCap": 216937644032
-  },
-  {
-   "t": "siegy.us",
-   "n": "Siemens Aktiengesellschaft",
-   "mktCap": 215065329664
-  },
-  {
-   "t": "mbfjf.us",
-   "n": "Mitsubishi UFJ Financial Group, Inc.",
-   "mktCap": 214617309184
-  },
-  {
-   "t": "gev.us",
-   "n": "GE Vernova Inc.",
-   "mktCap": 213607628800
+   "mktCap": 215219650560
   },
   {
    "t": "vz.us",
    "n": "Verizon Communications Inc.",
-   "mktCap": 212327759872
+   "mktCap": 212037648384
+  },
+  {
+   "t": "mbfjf.us",
+   "n": "Mitsubishi UFJ Financial Group, Inc.",
+   "mktCap": 211132186624
   },
   {
    "t": "mufg.us",
    "n": "Mitsubishi UFJ Financial Group, Inc.",
-   "mktCap": 212256407552
+   "mktCap": 211132186624
   },
   {
-   "t": "babaf.us",
+   "t": "smawf.us",
+   "n": "Siemens Aktiengesellschaft",
+   "mktCap": 211114328064
+  },
+  {
+   "t": "siegy.us",
+   "n": "Siemens Aktiengesellschaft",
+   "mktCap": 210877431808
+  },
+  {
+   "t": "gev.us",
+   "n": "GE Vernova Inc.",
+   "mktCap": 210862931968
+  },
+  {
+   "t": "baba.us",
    "n": "Alibaba Group Holding Limited",
-   "mktCap": 204638552064
-  },
-  {
-   "t": "gild.us",
-   "n": "Gilead Sciences, Inc.",
-   "mktCap": 204147326976
+   "mktCap": 204613664768
   },
   {
    "t": "mcd.us",
    "n": "McDonald's Corporation",
-   "mktCap": 203774181376
+   "mktCap": 203654184960
+  },
+  {
+   "t": "gild.us",
+   "n": "Gilead Sciences, Inc.",
+   "mktCap": 203217059840
   }
  ]
 }
