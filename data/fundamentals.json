@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T11:29:23.312Z",
+ "updatedAt": "2027-01-02T10:38:53.100Z",
  "source": "yahoo",
  "bySymbol": {
   "aapl.us": {
@@ -102,7 +102,7 @@
   },
   "ant.us": {
    "mktCap": 1934153220096,
-   "name": "Anthropic, PBC Class A Common Stock",
+   "name": "Anthropic, PBC",
    "price": 144.7,
    "fair": 149.52,
    "fairLabel": "analyst target",
@@ -146,11 +146,12 @@
    "mktCap": 1758681104384,
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
    "price": 339.09,
-   "fair": 592.09,
+   "fair": 596.94,
    "fairLabel": "analyst target",
-   "gapPct": 74.6,
+   "gapPct": 76,
+   "ratingLabel": "strong buy",
    "rec": {
-    "buy": 20,
+    "buy": 19,
     "hold": 1,
     "sell": 0
    }
@@ -357,9 +358,9 @@
    "mktCap": 521967403008,
    "name": "ASML Holding N.V.",
    "price": 1354.29,
-   "fair": 1939.33,
+   "fair": 1937.9,
    "fairLabel": "analyst target",
-   "gapPct": 43.2,
+   "gapPct": 43.1,
    "ratingLabel": "strong buy",
    "rec": {
     "buy": 38,
@@ -435,7 +436,6 @@
    "fair": 241.52,
    "fairLabel": "analyst target",
    "gapPct": 11.9,
-   "ratingLabel": "buy",
    "rec": {
     "buy": 21,
     "hold": 6,
@@ -644,13 +644,13 @@
    "mktCap": 295088783360,
    "name": "Intel Corporation",
    "price": 55.52,
-   "fair": 86.81,
+   "fair": 87.22,
    "fairLabel": "analyst target",
-   "gapPct": 56.4,
+   "gapPct": 57.1,
    "ratingLabel": "buy",
    "rec": {
     "buy": 14,
-    "hold": 33,
+    "hold": 32,
     "sell": 1
    }
   },
@@ -718,18 +718,18 @@
    "mktCap": 277817917440,
    "name": "CrowdStrike Holdings, Inc.",
    "price": 269.57,
-   "fair": 257.89,
+   "fair": 254.8,
    "fairLabel": "analyst target",
-   "gapPct": -4.3,
+   "gapPct": -5.5,
    "ratingLabel": "buy",
    "rec": {
     "buy": 41,
     "hold": 9,
-    "sell": 1
+    "sell": 2
    }
   },
   "shel.us": {
-   "mktCap": 277471297536,
+   "mktCap": 277368012800,
    "name": "Shell plc",
    "price": 99.26,
    "fair": 111.11,
@@ -743,7 +743,7 @@
    }
   },
   "rydaf.us": {
-   "mktCap": 275402686464,
+   "mktCap": 275300155392,
    "name": "Shell plc",
    "price": 49.26
   },
@@ -782,7 +782,6 @@
    "fair": 276.35,
    "fairLabel": "analyst target",
    "gapPct": -1,
-   "ratingLabel": "buy",
    "rec": {
     "buy": 13,
     "hold": 11,
@@ -790,7 +789,7 @@
    }
   },
   "hsbc.us": {
-   "mktCap": 262489276416,
+   "mktCap": 262479462400,
    "name": "HSBC Holdings plc",
    "price": 76.93,
    "fair": 103.02,
@@ -830,7 +829,7 @@
    }
   },
   "hbcyf.us": {
-   "mktCap": 259486679040,
+   "mktCap": 259476996096,
    "name": "HSBC Holdings plc",
    "price": 15.21
   },
@@ -841,7 +840,6 @@
    "fair": 341.55,
    "fairLabel": "analyst target",
    "gapPct": 20.4,
-   "ratingLabel": "buy",
    "rec": {
     "buy": 21,
     "hold": 13,
@@ -1131,7 +1129,6 @@
    "fair": 169.6,
    "fairLabel": "analyst target",
    "gapPct": 22.9,
-   "ratingLabel": "buy",
    "rec": {
     "buy": 3,
     "hold": 1,
@@ -1225,7 +1222,6 @@
    "fair": 18.7,
    "fairLabel": "analyst target",
    "gapPct": 19.8,
-   "ratingLabel": "strong buy",
    "rec": {
     "buy": 1,
     "hold": 0,
